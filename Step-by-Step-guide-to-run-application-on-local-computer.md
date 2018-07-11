@@ -39,12 +39,12 @@ Steps for starting using ALA:
 PS: "server.port", "localhost:", and password may be different, and are setted when PostgreSQL is installed;
 
 5. Before we should proceed to the next step, there is one important thing to do...
-~You have to add NPM to ~PATH~
+You have to add NPM to ~PATH
 To do this, please follow these steps:
-a) Use the global Search Charm to search "Environment Variables"
-b) Click "Edit system environment variables"
-c) Click "Environment Variables" in the dialog.
-d) In the "System Variables" box, search for Path and edit it to include C:\Program Files\nodejs 
+ a) Use the global Search Charm to search "Environment Variables"
+ b) Click "Edit system environment variables"
+ c) Click "Environment Variables" in the dialog.
+ d) In the "System Variables" box, search for Path and edit it to include C:\Program Files\nodejs 
 
 6. Now, go to "Frontend Folder" on the other window.
 What we need to do, is to open the "Terminal" situated in the footer of Intellij Window (see the screen shot: http://joxi.net/KAxNnp4cMvqwlm.png ).

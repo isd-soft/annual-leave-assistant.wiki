@@ -40,7 +40,7 @@ PS: "server.port", "localhost:", and password may be different, and are setted w
 
 5. Before we should proceed to the next step, there is one important thing to do...
 > You have to add NPM to ~PATH
-> To do this, please follow these steps:
+**To do this, please follow these steps:**
 * Use the global Search Charm to search "Environment Variables"
 * Click "Edit system environment variables"
 * Click "Environment Variables" in the dialog.

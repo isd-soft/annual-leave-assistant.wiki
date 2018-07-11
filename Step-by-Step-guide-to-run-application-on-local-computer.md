@@ -17,7 +17,6 @@
 4. Node.js=>latest version(it comes with Angular, and perfectly fits with above IDE).
 
 ### Further, I will use the shortened name of our app "ALA" - from Anual Leave Assistant
-Steps for starting using ALA:
 
 > There is needed to create manually database in PostGRE SQL
 
@@ -26,6 +25,8 @@ Please follow these steps:
 * 2) Select Databases 1 => Right Click => Create Database ( screen shot: http://joxi.net/v29oLR6f3RkdWr.png )=> Database: leaveassistant => Save;
 * 3) Now the database is created.
 **Please continue further the instructions...**
+
+Steps for starting using ALA:
 
 1. ALA is made up of 2 big pieces:
 	* Frontend (graphic interface);

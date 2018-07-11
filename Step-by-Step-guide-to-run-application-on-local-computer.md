@@ -38,7 +38,15 @@ Steps for starting using ALA:
 4. Open the "application.properties" => And make sure to set up correctly PostgreSQL access rows (see the screen shot: http://joxi.net/RmzN9B4c0jVp8m.png )
 PS: "server.port", "localhost:", and password may be different, and are setted when PostgreSQL is installed;
 
-5. Now, go to "Frontend Folder" on the other window.
+5. Before we should proceed to the next step, there is one important thing to do...
+~You have to add NPM to ~PATH~
+To do this, please follow these steps:
+a) Use the global Search Charm to search "Environment Variables"
+b) Click "Edit system environment variables"
+c) Click "Environment Variables" in the dialog.
+d) In the "System Variables" box, search for Path and edit it to include C:\Program Files\nodejs 
+
+6. Now, go to "Frontend Folder" on the other window.
 What we need to do, is to open the "Terminal" situated in the footer of Intellij Window (see the screen shot: http://joxi.net/KAxNnp4cMvqwlm.png ).
  * In the opened Terminal Window, type the command "cd frontend/", ( see the screen shot: http://joxi.net/vAWvXWai1BKlM2.png ).
 This will get you to: http://joxi.net/12MlWgqCMwX7dm.png ;
@@ -46,10 +54,10 @@ This will get you to: http://joxi.net/12MlWgqCMwX7dm.png ;
 This command will install all the necessary files for your application to run in Angular (you'll have to wait around 1 min).
 After this command, your app will "weight" a lot more.
 
-6. At this step, ALA should be ready to run.
+7. At this step, ALA should be ready to run.
 But, don't forget to open PostgreSQL Database (pgAdmin).
 
-7. To run the app, follow these short steps:
+8. To run the app, follow these short steps:
 	* In terminal, type "ng serve", see here: http://joxi.net/ZrJGQBlh9beZjm.png . This will cause your app to open.
 	When ALA is running from here, it should look like this: http://joxi.net/n2YveL3io7VdBA.png , and app can be accessed from: http://localhost:4200/ .
 	* Now, go to the other window (Backend Folder), and simply click here: http://joxi.net/BA0N9QPcJvwzvm.png .

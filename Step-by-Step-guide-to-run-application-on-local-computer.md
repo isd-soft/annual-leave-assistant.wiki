@@ -1,4 +1,4 @@
-## Anual Leave Assistant - Angular Web Application That Consumes a Spring REST API, on a PostgreSQL Database
+## Annual Leave Assistant - Angular Web Application That Consumes a Spring REST API, on a PostgreSQL Database
 
 ### Technologies:
 
@@ -16,7 +16,7 @@
 3. PostgreSQL Database >=10;
 4. Node.js=>latest version(it comes with Angular, and perfectly fits with above IDE).
 
-### Further, I will use the shortened name of our app "ALA" - from Anual Leave Assistant
+### Further, I will use the shortened name of our app "ALA" - from Annual Leave Assistant
 
 > There is needed to create manually database in PostGRE SQL
 

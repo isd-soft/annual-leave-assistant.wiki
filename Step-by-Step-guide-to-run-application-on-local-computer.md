@@ -28,7 +28,7 @@ _When a user tries to create a new template for Annual Leaves, the Title of the 
 > * Inside "properties.txt", please add path till "leaves reports", (template_path={path}\concediu). {path} - here you gonna insert your path!!
 > * Otherwise when you will try to download the leave request template, the function won't give you the right report! In fact the reports gonna be empty:(
 
-> There is needed to create manually database in PostGRE SQL
+**There is needed to create manually database in PostGRE SQL**
 
 Please follow these steps:
 * 1) After entering credentials, you will get this picture: http://joxi.net/E2pXz34c94ed92.png ;

@@ -29,6 +29,17 @@ Please follow these steps:
 
 Steps for starting using ALA:
 
+**Leaves Request Types Considerations**
+> When a user tries to create a new template for Annual Leaves, the Title of the new Annual Leave, has to be the same as when is inserted into the Database.
+> Which is in our case is Postgre SQL.
+
+=============================================
+"properties.txt" File Configuration:
+Important!!
+Inside "properties.txt", please add path till "leaves reports", (template_path={path}\concediu). {path} - here you gonna insert your path!!
+Otherwise when you will try to download the leave request template, the function won't give you the right report! In fact the reports gonna be empty:(
+=============================================
+
 1. ALA is made up of 2 big pieces:
 	* Frontend (graphic interface);
 	* Backend (functionalities, with integrated Database);
